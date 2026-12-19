@@ -1,0 +1,153 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 25px;
+}
+
+.employee-form,
+.table-box {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+h1,
+h2 {
+    color: #172b4d;
+}
+
+h1 {
+    margin-bottom: 25px;
+}
+
+.employee-form h2,
+.table-box h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 17px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #3478f6;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #245ec9;
+}
+
+/* TABLE */
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #172b4d;
+    color: white;
+}
+
+td {
+    color: #475569;
+    font-size: 14px;
+}
+
+/* MESSAGES */
+
+.message {
+    color: green;
+    background: #dcfce7;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 18px;
+}
+
+.error {
+    color: red;
+    background: #fee2e2;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 18px;
+}
+
+/* DELETE BUTTON */
+
+.delete-form {
+    display: inline;
+}
+
+.delete-btn {
+    background: none;
+    color: red;
+    padding: 0;
+}
+
+.delete-btn:hover {
+    background: none;
+    color: #b91c1c;
+}
+
+/* EMPTY MESSAGE */
+
+.empty-message {
+    text-align: center;
+    padding: 20px;
+    color: #8992a3;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 768px) {
+
+    .main-content {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .employee-form,
+    .table-box {
+        padding: 15px;
+    }
+}

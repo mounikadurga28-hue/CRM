@@ -1,0 +1,162 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 25px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #172b4d;
+    margin: 0;
+}
+
+.lead-form,
+.table-box {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #172b4d;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 17px;
+    border: 1px solid #d5dbe3;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #3478f6;
+}
+
+button {
+    background: #3478f6;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #245dcc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th,
+td {
+    padding: 13px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+th {
+    background: #172b4d;
+    color: white;
+}
+
+tr:hover {
+    background: #f8fafc;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.message {
+    color: #16803c;
+    background: #e9f8ef;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.error {
+    color: #c62828;
+    background: #fdecec;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.delete-form {
+    display: inline;
+}
+
+.delete-btn {
+    background: none;
+    color: #dc2626;
+    padding: 0;
+}
+
+.delete-btn:hover {
+    background: none;
+    text-decoration: underline;
+}
+
+.edit-link {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.edit-link:hover {
+    text-decoration: underline;
+}
+
+.status {
+    text-transform: capitalize;
+}
+
+.empty-message {
+    text-align: center;
+}
+
+@media(max-width: 768px) {
+
+    .main-content {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .page-header {
+        align-items: flex-start;
+    }
+
+}
